@@ -1,4 +1,4 @@
-console.log('Hallo ich bin Paul');
+console.log('Hallo Welt!!!');
 console.log('Ich lerne JavaScript.');
 console.log(42);
 console.log(3 + 4);
@@ -23,17 +23,10 @@ console.log(10 % 4);
 console.log(typeof 'true');
 console.log(Number('12') + 1);
 
-let kontostand = 200;
+let kontostand = 150;
 let jahre = 2;
-while (kontostand < 250) {
-  kontostand = kontostand * 2.20;
+while (kontostand < 200) {
+  kontostand = kontostand * 2.05;
   jahre++;
 }
 console.log(`Nach ${jahre} Jahren: ${kontostand.toFixed(2)} €`);
-
-let noten = [2, 1, 3, 2];
-let summe = 0;
-for (let note of noten) {
-  summe += note;
-}
-console.log("Durchschnitt:", summe / noten.length);
