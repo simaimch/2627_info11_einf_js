@@ -12,8 +12,9 @@ import {
 
 // Der Punkt (0|0) liegt unten links. x geht nach rechts, y nach oben.
 // Farben sind CSS-Farben, zum Beispiel "red", "lightblue" oder "#ff8800".
-/*
+
 // Formen
+/*
 Linie(50, 50, 200, 120);
 Kreis(300, 200, 40);
 Kreis(400, 200, 40, 'orange');
@@ -31,50 +32,36 @@ MausVor(100);
 MausDrehen(90);
 MausVor(100);
 MausDrehen(90);
-MausStop();
-*/
+MausStop();*/
 
-/*
-MausStart(100, 100);
-SetzeMausFarbe("red");
+/*aufgabe 1
+SetzeMausFarbe('darkred');
+MausStart(20, 20);
 
-
-for (let i=0; i<50; i++) {
-  
+for(let i= 0; i < 30; i++){
   MausDrehen(90);
-  MausVor(15);
+  MausVor(12);
   MausDrehen(-90);
-  MausVor(15);
-}
-MausStop();
-*/
-/*
-MausStart(100, 100);
-SetzeMausFarbe("red");
+  MausVor(20);
+}*/
 
-for (let i=0; i<50; i++) {
-  
+/*aufgabe 2
+SetzeMausFarbe('darkred');
+MausStart(20, 20);
+
+for(let i= 0; i < 30; i++){
   MausDrehen(90);
-  SetzeMausFarbe("green0");
-  MausVor(i);
+  MausVor(i+1);
   MausDrehen(-90);
-  SetzeMausFarbe("blue");
-  MausVor(15);
- 
+  MausVor(20);
 }
-MausStop();
-
 */
 
-MausStart(100, 100);
-SetzeMausFarbe('red');
+SetzeMausFarbe('darkred');
+MausStart(360, 240);
 
-for (let i = 0; i < 50; i++) {
-  MausDrehen(150);
-  MausVor(30);
-  MausDrehen(150);
-  MausVor(30);
-  MausDrehen(150);
-  MausVor(30);
-}
-MausStop();
+  MausVor(60)
+  MausDrehen(120)
+  MausVor(60)
+  MausDrehen(120)
+  MausVor(60)
