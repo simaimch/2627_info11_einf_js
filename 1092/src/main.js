@@ -34,18 +34,16 @@ MausVor(100);
 MausDrehen(90);
 MausStop();
 */
-SetzeMausFarbe('violet');
-MausStart(50, 50);
-MausDrehen(90);
-MausVor(12); 
-MausDrehen(-90);
-MausVor(20)
 
-for(let i=0;i < 16;i++){
+SetzeMausFarbe("red");
+MausStart(200, 350);
 
-MausDrehen(90);
-MausVor(i+1); 
-MausDrehen(-90);
-MausVor(20)
-
+for (let i = 0; i<15; i++){
+MausVor(120)
+MausDrehen(120)
+MausVor(120)
+MausDrehen(120)
+MausVor(120)
+MausDrehen(150)
 }
+
