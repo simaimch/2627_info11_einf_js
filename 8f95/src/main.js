@@ -34,14 +34,34 @@ MausDrehen(90);
 MausStop();
 */
 
-/* 
-Aufgabe 2
+/* Aufgabe 1
+MausStart(50,50);
+
+for(let i = 0; i < 30; i++){
+MausVor(30);
+MausDrehen(90);
+MausVor(30);
+MausDrehen(-90);
+}
 */
-SetzeMausFarbe('blue');
-MausStart(50, 50);
-for (let i = 1; i <= 30; i++) {
-  MausVor(10);
-  MausDrehen(90);
-  MausVor(i);
-  MausDrehen(-90);
+
+/* Aufgabe 2
+MausStart (50;50)
+for(let i = 0; i <= 30; i++){
+MausVor (10);
+MausDrehen (90);
+MausVor (i);
+MausDrehen (90);
+}
+*/
+
+for (let i = 0; i < 21; i++) {
+  MausStart(300, 300);
+  MausVor(i * 10);
+  MausDrehen(120);
+  MausVor(i * 10);
+  MausDrehen(120);
+  MausVor(i * 10);
+  MausDrehen(120);
+  MausDrehen(30);
 }
