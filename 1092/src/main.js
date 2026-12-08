@@ -34,16 +34,30 @@ MausVor(100);
 MausDrehen(90);
 MausStop();
 */
-
+/*
 SetzeMausFarbe("red");
 MausStart(200, 350);
 
+Aufgabe 3
+/*
 for (let i = 0; i<15; i++){
-MausVor(120)
+MausVor(i*12)
 MausDrehen(120)
-MausVor(120)
+MausVor(i*12)
 MausDrehen(120)
-MausVor(120)
+MausVor(i*12)
 MausDrehen(150)
 }
 
+MausFarbe("blue")
+MausStart(700, 250)
+*/
+
+function zeichneHaus(x,y) {
+  Rechteck(x, y, 120, 200
+    )
+    linie(x,y+70, x+35, y+200)
+
+}
+
+zeichneHaus(30, 30)
