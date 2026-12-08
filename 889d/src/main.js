@@ -12,7 +12,7 @@ import {
 /*
 // Der Punkt (0|0) liegt unten links. x geht nach rechts, y nach oben.
 // Farben sind CSS-Farben, zum Beispiel "red", "lightblue" oder "#ff8800".
-
+/*
 // Formen
 Linie(50, 50, 200, 120);
 Kreis(300, 200, 40);
@@ -33,10 +33,14 @@ MausVor(100);
 MausDrehen(90);
 MausStop();
 */
-SetzeMausFarbe('red');
-MausStart(20, 20);
-
-MausVor(100);
-MausDrehen(90);
-MausVor(100);
-MausDrehen(90);
+/*
+Aufgabe 2
+*/
+SetzeMausFarbe('blue');
+MausStart(50, 50);
+for (let i = 1; i <= 30; i++) {
+  MausVor(10);
+  MausDrehen(90);
+  MausVor(i);
+  MausDrehen(-90);
+}
