@@ -34,13 +34,29 @@ MausVor(100);
 MausDrehen(90);
 MausStop();
 */
-SetzeMausFarbe('blue');
-MausStart(50, 50);
 
-for (let i = 0; i < 20; i++) {
-  MausVor(10);
-  MausDrehen(2);
-  MausVor(18);
-  MausDrehen(1);
+/*
+SetzeMausFarbe('blue');
+MausStart(350, 350);
+
+for (let i = 0 ;i<15; i++){
+  const laenge=i*10
+  MausVor(laenge);
+MausDrehen(120);
+MausVor(laenge);
+MausDrehen(120);
+MausVor(laenge);
+ MausDrehen(150);
 }
+*/ 
+
+function zeicheHaus(x,y) {
+  Rechteck(x,y,70, 70)
+  Linie(x,y+70,x+35,y+130)
+  Linie(x+70,y+70,x+35,y+130)
+  Rechteck(x+5,y,15,30)
+  
+}
+
+zeicheHaus(20, 20)
 
