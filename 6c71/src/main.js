@@ -43,11 +43,7 @@ for (let i = 0; i < 30; i++) {
 }
 MausStop();
 */
-SetzeMausFarbe("violet")
-MausStart(350, 250)
-for (let i = 0; i < 30; i++);
-MausVor(150);
-MausDrehen(-130)
-MausVor(150)
-MausDrehen(-115)
-MausVor(120)
+let a=100
+let b=100
+Rechteck(a,b,50,50)
+Linie(a*0, b+14, , 10)
